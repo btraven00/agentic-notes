@@ -27,3 +27,8 @@ Links to the fast-moving field of agentic hype
 ## Recursive harnessing
 
 - https://github.com/google-research/harness2
+
+
+## Optimization
+
+- https://chszlab.github.io/AgenticAlgorithmEngineering/#quick-start
